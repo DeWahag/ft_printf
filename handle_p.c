@@ -16,9 +16,18 @@ int handle_p(va_list *arg)
 {
     unsigned long  addr;
     char *res;
+    int retval;
 
-    addr = (unsigned long)(va_arg(*arg, void *));
-    res = ft_itoa_base_up(addr, 16);
+    addr = (va_arg(*arg, unsigned long));
+    if (addr == 0)
+    {
+        ft_putstr("(nil)");
+        return (5);
+    }
+    res = ft_itoa_base_low(addr, 16);
+    ft_putstr("0x");
     ft_putstr(res);
-    return(ft_strlen(res));
+    retval = ft_strlen(res);
+    free(res);
+    return(retval + 2);
 }

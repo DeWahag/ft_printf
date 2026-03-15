@@ -24,7 +24,7 @@ int ft_printf(const char *flag, ...)
     {'x', handle_x},
     {'X', handle_X},
     {'p', handle_p},
-    {'%', handle_c},
+    {'%', handle_per},
     {0, NULL}
     };
     int i;

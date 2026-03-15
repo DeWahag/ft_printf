@@ -12,7 +12,7 @@
 
 #include "ft_printf.h"
 
-char *ft_itoa_base_up(long num, int base)
+char *ft_itoa_base_up(unsigned long num, int base)
 {
     static char digits[] = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
     char buffer[65];
@@ -59,7 +59,7 @@ char *ft_itoa_base_up(long num, int base)
     return result;
 }
 
-char *ft_itoa_base_low(long num, int base)
+char *ft_itoa_base_low(unsigned long num, int base)
 {
     static char digits[] = "0123456789abcdefghijklmnopqrstuvwxyz";
     char buffer[65];

@@ -14,11 +14,14 @@
 
 int handle_x(va_list *arg)
 {
-    int val;
+    unsigned int val;
     char *ret;
+    int ret_val;
     
-    val = va_arg(*arg, int);
+    val = va_arg(*arg, unsigned int);
     ret = ft_itoa_base_low(val, 16);
+    ret_val = ft_strlen(ret);
     ft_putstr(ret);
-    return(ft_strlen(ret)); 
+    free(ret);
+    return(ret_val); 
 }
