@@ -12,9 +12,9 @@
 
 #include "ft_printf.h"
 
-int handle_per(va_list *arg)
-{  
-    (void)arg; 
-    write(1, "%", 1);
-    return (1);
+int	handle_per(va_list *arg)
+{
+	(void)arg;
+	write(1, "%", 1);
+	return (1);
 }

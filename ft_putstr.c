@@ -14,8 +14,9 @@
 
 void	ft_putstr(const char *s)
 {
-	int i = 0;
+	int	i;
 
+	i = 0;
 	if (!s)
 		return ;
 	while (s[i])

@@ -21,7 +21,6 @@ char *ft_itoa_base_up(unsigned long num, int base)
 
     if (base < 2 || base > 36)
         return NULL;
-
     if (num == 0)
     {
         buffer[i++] = '0';
@@ -43,19 +42,14 @@ char *ft_itoa_base_up(unsigned long num, int base)
         if (negative)
             buffer[i++] = '-';
     }
-
     buffer[i] = '\0';
-
     char *result = malloc(i + 1);
     if (!result)
         return NULL;
-
     int j = 0;
     while (i > 0)
         result[j++] = buffer[--i];
-
     result[j] = '\0';
-
     return result;
 }
 

@@ -12,11 +12,11 @@
 
 #include "ft_printf.h"
 
-int handle_c(va_list *arg)
+int	handle_c(va_list *arg)
 {
-    char c;
-    
-    c = va_arg(*arg, int);
-    write(1, &c, 1);
-    return (1);
+	char	c;
+
+	c = va_arg(*arg, int);
+	write(1, &c, 1);
+	return (1);
 }

@@ -15,8 +15,8 @@
 int	ft_putnbr_unsigned(unsigned int n)
 {
 	char	c;
-	int	count;
-	
+	int		count;
+
 	count = 0;
 	if (n > 9)
 	{

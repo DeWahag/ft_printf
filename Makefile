@@ -19,7 +19,7 @@ ARFLAGS = rcs
 NAME = libftprintf.a
 
 SRCS = ft_itoa_base.c ft_printf.c ft_putnbr.c ft_putnbr_unsigned.c ft_putstr.c ft_strlcpy.c \
-ft_strlen.c handle_c.c handle_int.c handle_p.c handle_s.c handle_u.c handle_x.c handle_X.c ft_printf.c handle_per.c
+ft_strlen.c handle_c.c handle_int.c handle_p.c handle_s.c handle_u.c handle_x.c handle_x_up.c ft_printf.c handle_per.c
 
 OBJS = $(SRCS:.c=.o)
 

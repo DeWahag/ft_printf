@@ -15,8 +15,8 @@
 int	ft_putnbr(int n)
 {
 	char	c;
-	int	count;
-	
+	int		count;
+
 	count = 0;
 	if (n == -2147483648)
 	{
@@ -36,6 +36,5 @@ int	ft_putnbr(int n)
 	c = n % 10 + '0';
 	write(1, &c, 1);
 	++count;
-
 	return (count);
 }

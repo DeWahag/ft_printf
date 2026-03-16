@@ -12,12 +12,12 @@
 
 #include "ft_printf.h"
 
-int handle_u(va_list *arg)
+int	handle_u(va_list *arg)
 {
-    unsigned int val;
-    int count;
+	unsigned int	val;
+	int				count;
 
-    val = va_arg(*arg, unsigned int);
-    count = ft_putnbr_unsigned(val);
-    return (count);
+	val = va_arg(*arg, unsigned int);
+	count = ft_putnbr_unsigned(val);
+	return (count);
 }

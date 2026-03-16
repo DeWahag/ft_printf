@@ -12,16 +12,16 @@
 
 #include "ft_printf.h"
 
-int handle_s(va_list *arg)
+int	handle_s(va_list *arg)
 {
-    char *ptr;
+	char	*ptr;
 
-    ptr = va_arg(*arg, char *);
-    if (!ptr)
-    {
-        ft_putstr("(null)");
-        return (6);
-    }
-    ft_putstr(ptr);
-    return (ft_strlen(ptr));
+	ptr = va_arg(*arg, char *);
+	if (!ptr)
+	{
+		ft_putstr("(null)");
+		return (6);
+	}
+	ft_putstr(ptr);
+	return (ft_strlen(ptr));
 }

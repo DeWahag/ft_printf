@@ -12,22 +12,22 @@
 
 #include "ft_printf.h"
 
-int handle_p(va_list *arg)
+int	handle_p(va_list *arg)
 {
-    unsigned long  addr;
-    char *res;
-    int retval;
+	unsigned long	addr;
+	char			*res;
+	int				retval;
 
-    addr = (va_arg(*arg, unsigned long));
-    if (addr == 0)
-    {
-        ft_putstr("(nil)");
-        return (5);
-    }
-    res = ft_itoa_base_low(addr, 16);
-    ft_putstr("0x");
-    ft_putstr(res);
-    retval = ft_strlen(res);
-    free(res);
-    return(retval + 2);
+	addr = (va_arg(*arg, unsigned long));
+	if (addr == 0)
+	{
+		ft_putstr("(nil)");
+		return (5);
+	}
+	res = ft_itoa_base_low(addr, 16);
+	ft_putstr("0x");
+	ft_putstr(res);
+	retval = ft_strlen(res);
+	free(res);
+	return (retval + 2);
 }
